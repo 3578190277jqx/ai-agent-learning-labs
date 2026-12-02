@@ -1,0 +1,155 @@
+[
+  {
+    "question": "客服收到退款、技术故障和普通咨询三类请求，想让它们分别走各自的处理流程，该用哪种工作流？",
+    "answerable": true,
+    "evidence": [
+      "Routing",
+      "对输入分类"
+    ],
+    "answer_keywords": [
+      "路由"
+    ]
+  },
+  {
+    "question": "代码改动可能涉及哪些文件每次都不一样，哪种模式可以让主模型临时决定拆成哪些任务，再收集结果？",
+    "answerable": true,
+    "evidence": [
+      "Orchestrator-Workers",
+      "动态分解任务"
+    ],
+    "answer_keywords": [
+      "编排器"
+    ]
+  },
+  {
+    "question": "我想先写一版译文，让另一个模型挑问题，再按意见改几轮。这对应哪种工作流？",
+    "answerable": true,
+    "evidence": [
+      "Evaluator-Optimizer",
+      "循环迭代"
+    ],
+    "answer_keywords": [
+      "评估器",
+      "优化器"
+    ]
+  },
+  {
+    "question": "我想对同一批输出做几次独立合规判断，再汇总票数，属于并行化的哪一种做法？",
+    "answerable": true,
+    "evidence": [
+      "Voting",
+      "同一任务多次跑"
+    ],
+    "answer_keywords": [
+      "投票"
+    ]
+  },
+  {
+    "question": "写代码的 Agent 一切换目录就容易改错文件，笔记里的项目对工具的路径参数做了什么调整？",
+    "answerable": true,
+    "evidence": [
+      "相对路径",
+      "强制绝对路径"
+    ],
+    "answer_keywords": [
+      "绝对路径"
+    ]
+  },
+  {
+    "question": "要让 Agent 探索一个大数据库，怎样避免一开始就把整份数据都放进上下文？",
+    "answerable": true,
+    "evidence": [
+      "轻量级标识符",
+      "运行时用工具动态加载"
+    ],
+    "answer_keywords": [
+      "按需"
+    ]
+  },
+  {
+    "question": "对话快到上下文上限了，Claude Code 在总结旧对话时会特意留下哪些开发信息？",
+    "answerable": true,
+    "evidence": [
+      "架构决策",
+      "未解决的 bug",
+      "实现细节"
+    ],
+    "answer_keywords": [
+      "架构",
+      "bug",
+      "实现"
+    ]
+  },
+  {
+    "question": "长任务已经拆好里程碑，每次重置对话后还要接着做，笔记推荐哪种上下文管理办法？",
+    "answerable": true,
+    "evidence": [
+      "笔记 Note-taking",
+      "明确里程碑"
+    ],
+    "answer_keywords": [
+      "笔记"
+    ]
+  },
+  {
+    "question": "主 Agent 把研究交给子 Agent，子 Agent 最后通常带回的是哪类内容？",
+    "answerable": true,
+    "evidence": [
+      "只返回精炼摘要",
+      "1,000–2,000 token"
+    ],
+    "answer_keywords": [
+      "摘要"
+    ]
+  },
+  {
+    "question": "设备 12 那天 17:00 刚有人用完，下一位约 18:00。我能约中间这一小时吗？",
+    "answerable": true,
+    "evidence": [
+      "17:00",
+      "18:00",
+      "允许首尾相接"
+    ],
+    "answer_keywords": [
+      "可以",
+      "首尾相接"
+    ]
+  },
+  {
+    "question": "我想预约设备 13，但那段时间没跟任何人撞车，为什么还是不能约？",
+    "answerable": true,
+    "evidence": [
+      "设备 13 维修中"
+    ],
+    "answer_keywords": [
+      "维修"
+    ]
+  },
+  {
+    "question": "第二课返回了 available=false，我能据此认定调用工具失败了吗？",
+    "answerable": true,
+    "evidence": [
+      "available=false",
+      "不代表调用执行失败"
+    ],
+    "answer_keywords": [
+      "不可预约"
+    ]
+  },
+  {
+    "question": "这套 Agent 做 500 次工具调用要花多少钱？",
+    "answerable": false
+  },
+  {
+    "question": "笔记里的 SWE-bench 编码 Agent 改成绝对路径后，解决率具体提高了几个百分点？",
+    "answerable": false
+  },
+  {
+    "question": "Claude Code 在上下文还剩多少 token 时开始自动压缩？",
+    "answerable": false
+  },
+  {
+    "question": "设备 13 预计几点修好，能赶上当天 18:00 的预约吗？",
+    "answerable": false
+  }
+]

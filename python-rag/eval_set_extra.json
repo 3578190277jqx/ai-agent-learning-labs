@@ -1,0 +1,23 @@
+[
+  {"question": "团队想把任务拆成固定的几步,每一步的输出交给下一步处理,还想在中间插入程序检查防止跑偏,这属于哪种工作流模式?", "answerable": true, "evidence": ["程序化检查"], "answer_keywords": [["Chaining", "提示链"]]},
+  {"question": "什么前提下值得用“一次调用生成、另一次调用点评、再循环改”这种做法?", "answerable": true, "evidence": ["明确评估标准"], "answer_keywords": [["评估标准", "评判标准"]]},
+  {"question": "一个实例负责回答用户问题,另一个实例专门筛查有没有不当内容,这属于并行化里的哪个变体?", "answerable": true, "evidence": ["分片", "筛查不当内容"], "answer_keywords": [["分片", "Sectioning"]]},
+  {"question": "“编排器-工作者”和“并行化”拓扑上都是多个模型同时干活,两者的关键区别在哪?", "answerable": true, "evidence": ["灵活性不同"], "answer_keywords": [["动态", "临时", "不是预先", "不预先"]]},
+  {"question": "同样是用 LLM 完成任务,“代码路径是预先写死的”和“由模型自己决定流程和工具使用”分别叫什么?", "answerable": true, "evidence": ["预定义的代码路径", "动态决定"], "answer_keywords": [["工作流", "Workflow"], ["智能体", "Agent"]]},
+  {"question": "与其反复提醒模型别把工具用错,不如从参数设计上让出错变得更难,这种思路叫什么?", "answerable": true, "evidence": ["防呆设计"], "answer_keywords": [["防呆", "Poka-yoke", "poka-yoke"]]},
+  {"question": "上下文里的 token 越多,模型准确找回其中信息的能力反而下降,文章把这种现象叫什么?", "answerable": true, "evidence": ["上下文腐化"], "answer_keywords": [["腐化", "Context Rot", "context rot"]]},
+  {"question": "在系统提示里把复杂逻辑写成一大堆 if-else 条件,会有什么问题?", "answerable": true, "evidence": ["写死复杂脆弱的 if-else"], "answer_keywords": [["脆弱", "难维护"]]},
+  {"question": "怎么判断一套工具设计得太臃肿、边界太模糊?", "answerable": true, "evidence": ["人类工程师"], "answer_keywords": [["人类工程师", "工程师"]]},
+  {"question": "Claude Code 怎么做到一部分上下文提前准备好、另一部分又能按需灵活获取?", "answerable": true, "evidence": ["CLAUDE.md", "glob"], "answer_keywords": [["CLAUDE.md", "glob", "grep"]]},
+  {"question": "Claude 玩宝可梦的例子里,除了记录训练进度,agent 还自发做了什么?", "answerable": true, "evidence": ["Pokémon", "地图"], "answer_keywords": [["地图"]]},
+  {"question": "ToolExecutor 在真正调用业务方法之前,依次做了哪些检查?", "answerable": true, "evidence": ["工具名称检查", "必填参数检查"], "answer_keywords": [["工具名称", "工具名"], ["必填参数", "必填"]]},
+  {"question": "为什么检查预约冲突时,不能只和其中一条已有预约比较?", "answerable": true, "evidence": ["必须检查所有预约"], "answer_keywords": [["所有", "全部", "每一条", "每条", "各条"]]},
+  {"question": "需要同时并行探索很多方向的复杂研究分析,三种长任务上下文策略里该选哪种?", "answerable": true, "evidence": ["复杂研究与分析", "并行探索收益大"], "answer_keywords": [["多 Agent", "多Agent", "子 Agent", "子Agent", "多智能体", "子智能体"]]},
+  {"question": "为什么说用现成的 agent 框架虽然上手快,出了问题却很难排查?", "answerable": true, "evidence": ["遮蔽底层 prompt 和响应"], "answer_keywords": [["遮蔽", "抽象层", "底层"]]},
+  {"question": "想做一个 agent 应用,文章建议从什么方式起步,而不是先上框架?", "answerable": true, "evidence": ["直接用 LLM API"], "answer_keywords": [["API"]]},
+  {"question": "Voting 模式里投票阈值具体应该设成多少,才能平衡假阳性和假阴性?", "answerable": false},
+  {"question": "评估器-优化器循环一般迭代几轮就该停下来?", "answerable": false},
+  {"question": "第二课里模型发出的工具调用请求用的是什么 JSON 字段格式?", "answerable": false},
+  {"question": "Anthropic 的记忆工具(memory tool)是怎么收费的?", "answerable": false},
+  {"question": "真实系统里预约提交时的并发校验具体用什么技术实现?", "answerable": false}
+]
